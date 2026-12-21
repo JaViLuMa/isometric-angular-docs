@@ -72,7 +72,7 @@ const config: Config = {
           label: "Docs",
         },
         {
-          href: "https://github.com/JaViLuMa/isometric-angular",
+          href: "https://github.com/JaViLuMa/isometric/tree/main/packages/angular/projects/isometric-angular",
           label: "GitHub",
           position: "right",
         },
@@ -95,7 +95,7 @@ const config: Config = {
           items: [
             {
               label: "GitHub",
-              href: "https://github.com/JaViLuMa/isometric-angular",
+              href: "https://github.com/JaViLuMa/isometric/tree/main/packages/angular/projects/isometric-angular",
             },
           ],
         },

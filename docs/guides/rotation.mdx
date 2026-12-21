@@ -72,22 +72,3 @@ export class RotatingPlane {}
 | `duration` | `number`           | Animation duration (seconds).                              |
 
 The animation runs linearly and repeats forever.
-
-:::warning[Version 1.0.0]
-
-In `isometric-angular@1.0.0` the `from` and `to` values are not applied yet, so the animation always turns from `0deg` to `360deg`. Until this is fixed, keep `rotation` for the duration and delay, and set the angles through the CSS variables the animation reads:
-
-```html
-<div
-  isometric-plane
-  [size]="{ width: 6, height: 3 }"
-  color="cyan"
-  [rotation]="{ from: 0, to: 180, duration: 2 }"
-  [style.--rotation-from]="'0deg'"
-  [style.--rotation-to]="'180deg'"
-></div>
-```
-
-With a `delay`, also set `--isometric-rotate-from`, which holds the angle shown before the animation starts.
-
-:::
