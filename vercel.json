@@ -1,0 +1,25 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/docs/guides/css-variables{/}?",
+      "destination": "https://isometric-docs.vercel.app/docs/api/css-variables?framework=angular",
+      "permanent": true
+    },
+    {
+      "source": "/docs/guides/host-elements{/}?",
+      "destination": "https://isometric-docs.vercel.app/docs/guides/html-elements?framework=angular",
+      "permanent": true
+    },
+    {
+      "source": "/docs/:path+{/}?",
+      "destination": "https://isometric-docs.vercel.app/docs/:path+?framework=angular",
+      "permanent": true
+    },
+    {
+      "source": "/(.*)",
+      "destination": "https://isometric-docs.vercel.app/?framework=angular",
+      "permanent": true
+    }
+  ]
+}
